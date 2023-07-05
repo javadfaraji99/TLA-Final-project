@@ -4,7 +4,7 @@ At first I coverted the grammar to its chomsky normal form, then using cyk algor
 This is the sample test.
 input:
 3
-<S> -> a<S>b | a<A> | b<B>
+/<S/> -/> a/<S/>b | a/<A> | b<B>
 <A> -> a<A> | #
 <B> -> b<B> | #
 aaab
